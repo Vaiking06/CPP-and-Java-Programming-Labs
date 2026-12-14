@@ -1,0 +1,86 @@
+
++---------------------------------------------------------------+
+|                [1mLoading the databse from db.txt[0m                |
++---------------------------------------------------------------+
+
+lion has been added
+iguana has been added
+eagle has been added
+hippo has been added
+
++---------------------------------------------------------------+
+|                   [1mDatabase has been loaded[0m                    |
++---------------------------------------------------------------+
+
++---------------------------------------------------------------+
+|                [1mYou can enter your commands now[0m                |
++---------------------------------------------------------------+
+
+total species 4
+mammal 1
+lion 2 carnivore
+reptile 1
+iguana 4 medium
+bird 1
+eagle 2 insect
+aquatic 1
+hippo 2 plants
+-----------------------------------------------------------------
+invalid command
+-----------------------------------------------------------------
+human has been added
+-----------------------------------------------------------------
+parrot has been added
+-----------------------------------------------------------------
+crocodile has been added
+-----------------------------------------------------------------
+seahorse has been added
+-----------------------------------------------------------------
+mammal 2
+lion 2 carnivore
+human 5 carnivore
+-----------------------------------------------------------------
+panda has been added
+-----------------------------------------------------------------
+mammal 3
+lion 2 carnivore
+human 5 carnivore
+panda 2 herbivore
+-----------------------------------------------------------------
+aquatic species does not support grain attribute
+-----------------------------------------------------------------
+Species type must be M/R/B/Q and not X
+-----------------------------------------------------------------
+dolphin has been added
+-----------------------------------------------------------------
+aquatic 3
+hippo 2 plants
+seahorse 4 plants
+dolphin 3 plants
+-----------------------------------------------------------------
+There are only 3 dolphins existing
+-----------------------------------------------------------------
+all seahorses have been removed completely
+-----------------------------------------------------------------
+1 hippos were deleted
+-----------------------------------------------------------------
+total species 9
+mammal 3
+lion 2 carnivore
+human 5 carnivore
+panda 2 herbivore
+reptile 2
+iguana 4 medium
+crocodile 1 large
+bird 2
+eagle 2 insect
+parrot 2 grain
+aquatic 2
+hippo 1 plants
+dolphin 3 plants
+-----------------------------------------------------------------
+0
+
++---------------------------------------------------------------+
+|              [1mDatabase has been updated in db.txt[0m              |
++---------------------------------------------------------------+

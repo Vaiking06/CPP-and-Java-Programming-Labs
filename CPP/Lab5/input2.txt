@@ -1,0 +1,18 @@
+show A
+Add M human 5 carnivore
+add M human 5 carnivore
+add B parrot 2 grain
+add R crocodile 1 large
+add Q seahorse 4 plants
+show M
+add M panda 2 herbivore
+show M
+add Q dolphin 3 grain
+add X dolphin 3 plants
+add Q dolphin 3 plants
+show Q
+delete Q dolphin 5
+delete Q seahorse 4
+delete Q hippo 1
+show A
+exit

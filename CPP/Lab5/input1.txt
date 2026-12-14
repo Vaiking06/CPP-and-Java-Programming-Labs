@@ -1,0 +1,11 @@
+add M lion 2 insect
+add M lion 2 carnivore
+add M lion 2 herbivore
+add M lion 2 carnivore
+add R iguana 4 medium
+add B eagle 2 insect
+add Q hippo 2 plants
+show M
+delete M lion 2
+show A
+exit
