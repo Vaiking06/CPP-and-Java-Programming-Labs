@@ -1,28 +1,30 @@
 # C++ and Java Programming Labs
 
-A collection of C++ and Java programming laboratory assignments, exercises, and practice projects covering fundamental programming concepts, object-oriented design, data structures, and software development.
+A collection of programming laboratory assignments, exercises, and practice projects in C, C++, and Java, covering procedural programming, object-oriented design, data structures, file handling, exception handling, and multithreading.
 
-This repository contains coursework and implementations in both C++ and Java, organized by programming language and laboratory assignment.
+This repository brings together programming coursework organized by language, with individual lab assignments, source code, test cases, and supporting documentation.
 
 ---
 
 ## Repository Overview
 
-| Language | Labs | Focus |
+| Directory | Contents | Focus |
 |---|---|---|
-| C++ | Lab 1–5 | Procedural programming, OOP, inheritance, polymorphism, file handling and persistence |
-| Java | Lab 1–4 | Encapsulation, constructors, inheritance, interfaces, abstraction and multithreading |
-| Additional | Practice Projects | Independent Java and C++ programming exercises |
+| `CPP/` | Lab 1–5 | Procedural programming, OOP, inheritance, polymorphism, file handling and persistence |
+| `JAVA/` | Lab 1–4 | Encapsulation, constructors, inheritance, interfaces, abstraction and multithreading |
+| `JAVA/` | Additional practice | Java fundamentals, collections, C++ integration and independent exercises |
 
 ---
 
-# C++ Programming Labs
+# C / C++ Programming Labs
 
-## Lab 1 – Procedural Programming in C
+The C/C++ laboratory assignments explore procedural and object-oriented programming through a sequence of increasingly complex applications.
+
+## Lab 1 – Olympic Calendar Management in C
 
 **Directory:** `CPP/Lab1/`
 
-Implementation of a calendar scheduling system for the Summer Olympics using C.
+Implementation of an Olympic calendar scheduling system using C.
 
 ### Concepts Covered
 
@@ -32,46 +34,45 @@ Implementation of a calendar scheduling system for the Summer Olympics using C.
 - String manipulation.
 - File and input handling.
 - Command-line argument processing.
-- Error handling and validation.
+- Input validation and error handling.
 - Calendar and event scheduling.
 
-The system manages multiple venues, each with its own event calendar, supporting venue creation, deletion, event scheduling, and conflict detection.
+The application manages venues and their associated event calendars, supporting venue management, event scheduling, and conflict detection.
 
-## Lab 2 – Object-Oriented Programming in C++
+## Lab 2 – Olympic Calendar Management Using C++
 
 **Directory:** `CPP/Lab2/`
 
-Reimplementation of the Olympic calendar scheduling system using object-oriented design principles.
+Reimplementation of the Olympic calendar scheduling application using C++ and object-oriented programming principles.
 
 ### Concepts Covered
 
-- Object-oriented design methodology.
 - Classes and objects.
-- Data members and member functions.
 - Encapsulation.
 - Constructors.
+- Data members and member functions.
+- Object-oriented modelling.
 - Relationships between entities.
 - UML class diagrams.
 
-The procedural implementation from Lab 1 is redesigned using C++ classes while preserving the original program's functionality.
+This assignment transitions the procedural implementation from Lab 1 into an object-oriented design.
 
-## Lab 3 – Advanced Event and Congregation Management
+## Lab 3 – Congregation and Event Management
 
 **Directory:** `CPP/Lab3/`
 
-Extension of the calendar scheduling system to support multiple large-scale congregations, including games, concerts, conferences, and conventions.
+Extension of the calendar management application to support multiple congregations, including games, concerts, conferences, and conventions.
 
 ### Features
 
-- Managing multiple congregations simultaneously.
-- Adding and deleting venues and events independently for each congregation.
-- Supporting international venue addresses.
-- Date handling using `YYYY-MM-DD`.
-- Time handling using `hh:mm`.
-- Event scheduling with 15-minute time alignment.
-- Minimum event duration constraints.
-- Venue cleaning intervals between consecutive events.
-- Cross-day scheduling validation.
+- Managing multiple congregations.
+- Adding and deleting venues and events.
+- Independent event calendars.
+- International venue addresses.
+- Date and time handling.
+- Event scheduling and validation.
+- Venue cleaning intervals.
+- Cross-day scheduling constraints.
 
 ### Concepts Covered
 
@@ -80,15 +81,14 @@ Extension of the calendar scheduling system to support multiple large-scale cong
 - Encapsulation and abstraction.
 - Dynamic memory management.
 - Date and time processing.
-- Input validation and scheduling constraints.
+- Input validation.
+- Scheduling constraints.
 
-## Lab 4 – Inheritance and Specialized Event Management
+## Lab 4 – Inheritance-Based Congregation Management
 
 **Directory:** `CPP/Lab4/`
 
-Further extension of the congregation management application through specialized classes and inheritance.
-
-The system introduces different congregation types and their associated programs, events, and venue requirements.
+Further extension of the congregation management application using inheritance and specialized class structures.
 
 ### Concepts Covered
 
@@ -100,22 +100,22 @@ The system introduces different congregation types and their associated programs
 - Type-specific validation.
 - Object-oriented extensibility.
 
-The implementation introduces specialized requirements for different congregation categories, including games, conferences, and concerts.
+The implementation explores how specialized congregation categories can have their own requirements while sharing common functionality.
 
 ## Lab 5 – Zoo Animal Management System
 
 **Directory:** `CPP/Lab5/`
 
-Implementation of a zoo animal management system with support for multiple animal categories and persistent data storage.
+Implementation of a zoo animal management system with multiple animal categories and persistent data storage.
 
 ### Features
 
-- Managing multiple categories of animal species.
+- Managing different animal species.
 - Adding, deleting, and displaying animal records.
-- Saving the database to a file.
-- Loading previously stored records on startup.
+- Saving records to files.
+- Loading previously stored records.
 - Maintaining database state across program executions.
-- Exception handling for file-related errors.
+- Handling file-related exceptions.
 
 ### Concepts Covered
 
@@ -123,7 +123,7 @@ Implementation of a zoo animal management system with support for multiple anima
 - Virtual functions.
 - Virtual destructors.
 - Dynamic memory management.
-- STL vectors or lists.
+- STL containers.
 - File handling and persistence.
 - Exception handling using `try`, `throw`, and `catch`.
 - Makefiles and compilation.
@@ -132,19 +132,20 @@ Implementation of a zoo animal management system with support for multiple anima
 
 # Java Programming Labs
 
-## Lab 1 – Encapsulation and Constructors
+The Java laboratory assignments explore object-oriented programming through application-oriented exercises, progressing from encapsulation and constructors to inheritance, interfaces, abstraction, and multithreading.
+
+## Lab 1 – ShopEase: Encapsulation and Constructors
 
 **Directory:** `JAVA/Lab1/`
 
-Development of a basic e-commerce customer management module called **ShopEase**.
+Development of a basic e-commerce customer and shopping cart management application called ShopEase.
 
 ### Features
 
 - Customer information management.
-- Shopping cart implementation.
 - Product management.
+- Shopping cart implementation.
 - Automatically generated product IDs.
-- Constructor overloading.
 - Controlled access to customer and product information.
 
 ### Concepts Covered
@@ -156,11 +157,11 @@ Development of a basic e-commerce customer management module called **ShopEase**
 - Accessor methods.
 - Object composition.
 
-## Lab 2 – Inheritance and Polymorphism
+## Lab 2 – ShopEase: Inheritance and Polymorphism
 
 **Directory:** `JAVA/Lab2/`
 
-Extension of the ShopEase application to support different customer types and product categories.
+Extension of ShopEase to support different customer types and product categories.
 
 ### Features
 
@@ -168,7 +169,7 @@ Extension of the ShopEase application to support different customer types and pr
 - Premium customer discounts.
 - Electronics and fashion product categories.
 - Product stock management.
-- Prevention of adding out-of-stock products to shopping carts.
+- Shopping cart validation.
 
 ### Concepts Covered
 
@@ -176,14 +177,14 @@ Extension of the ShopEase application to support different customer types and pr
 - Base and derived classes.
 - Method overriding.
 - Polymorphism.
-- Specialized object behaviour.
 - Code reusability.
+- Specialized object behaviour.
 
-## Lab 3 – Abstraction, Interfaces and Order Management
+## Lab 3 – ShopEase: Abstraction, Interfaces and Order Management
 
 **Directory:** `JAVA/Lab3/`
 
-Extension of ShopEase with an order management system and multiple payment methods.
+Extension of the ShopEase application with order management and multiple payment methods.
 
 ### Features
 
@@ -203,30 +204,29 @@ Extension of ShopEase with an order management system and multiple payment metho
 - Abstraction.
 - Extensible payment processing.
 
-## Lab 4 – EduQuiz Online Quiz Management System
+## Lab 4 – EduQuiz: Online Quiz Management System
 
 **Directory:** `JAVA/Lab4/`
 
-Development of an online quiz management application called **EduQuiz**.
+Development of an online quiz management application called EduQuiz.
 
 The application supports student and administrator roles, user authentication, quiz creation, question management, quiz participation, and scoring.
 
 ### Features
 
 - Student and administrator registration.
-- User authentication and login.
-- Role-based access control.
+- User authentication.
+- Role-based access.
 - Quiz creation and management.
-- Question addition and management.
+- Question management.
 - Student quiz participation.
 - Answer evaluation and scoring.
-- Concurrent student participation.
 
 ### Concepts Covered
 
 - Object-oriented design.
-- Inheritance and abstraction.
 - Encapsulation.
+- Inheritance and abstraction.
 - Multithreading.
 - Thread synchronization.
 - Concurrent execution.
@@ -236,7 +236,7 @@ The application supports student and administrator roles, user authentication, q
 
 # Additional Practice and Projects
 
-Apart from the prescribed laboratory assignments, the repository also contains independent practice programs and additional projects.
+Apart from the prescribed laboratory assignments, the repository also contains independent programming exercises and practice projects.
 
 ## MyLearning
 
@@ -249,20 +249,16 @@ A collection of Java practice programs exploring:
 - Strings and string manipulation.
 - Vectors.
 - Maps and collections.
-- Basic multithreading.
+- Multithreading.
 - Main thread execution.
 
 ## Number Guessing Game
 
 **Directory:** `JAVA/numbergame/`
 
-An implementation of a number-guessing game with Java and C++ components.
+A number-guessing game implementation involving Java and C++ components.
 
-Includes:
-- Java implementation.
-- C++ implementation.
-- Header file for the C++ implementation.
-- Shared library component.
+The directory contains the Java implementation, C++ source, header file, and associated shared library.
 
 ## Practice Programs
 
@@ -277,16 +273,16 @@ Additional Java and C++ practice programs, helper classes, and test files.
 | Category | Topics |
 |---|---|
 | Programming Languages | C, C++, Java |
-| Programming Paradigms | Procedural Programming, Object-Oriented Programming |
+| Programming Paradigms | Procedural and Object-Oriented Programming |
 | OOP Principles | Encapsulation, Inheritance, Polymorphism, Abstraction |
 | Memory Management | Dynamic Memory Allocation |
 | Data Structures | Arrays, Vectors, Lists, Maps |
-| File Handling | File I/O, Persistent Storage |
+| File Handling | File I/O and Persistent Storage |
 | Exception Handling | Try, Throw, Catch |
+| C++ Features | STL, Virtual Functions, Virtual Destructors |
 | Java Features | Constructors, Interfaces, Abstract Classes |
-| Concurrency | Multithreading, Thread Synchronization |
-| C++ Features | Virtual Functions, Virtual Destructors, STL |
-| Build Tools | Makefiles, C++ Compilation |
+| Concurrency | Multithreading and Thread Synchronization |
+| Build Tools | Makefiles and Language Compilers |
 
 ---
 
@@ -318,6 +314,64 @@ CPP-and-Java-Programming-Labs/
 ```
 
 ---
+
+## Compilation and Execution
+
+### C Programs
+
+Compile using GCC:
+
+```bash
+gcc filename.c -o program
+./program
+```
+
+### C++ Programs
+
+Compile using G++:
+
+```bash
+g++ filename.cpp -o program
+./program
+```
+
+For programs involving multiple source files:
+
+```bash
+g++ main.cpp helper.cpp -o program
+./program
+```
+
+Where a `Makefile` is provided, use:
+
+```bash
+make
+```
+
+### Java Programs
+
+Compile Java source files:
+
+```bash
+javac *.java
+```
+
+Run the main class:
+
+```bash
+java Main
+```
+
+The actual compilation commands may vary depending on the lab's file organization and dependencies.
+
+---
+
+## Notes
+
+- Each lab directory contains its respective source files, test cases, sample inputs/outputs, and assignment documentation where available.
+- Compiled binaries and generated Java `.class` files are excluded from version control.
+- Some programs may require specific input files or compilation dependencies.
+- The C++ and Java source files are retained as the primary implementation and learning material.
 
 ## License
 
