@@ -1,0 +1,100 @@
+-1
+Error
+-1
+Error
+0
+0
+2
+Indian Olympics Games 01-10-2024 15-10-2024
+Indian Premiere League Games 10-10-2024 31-10-2024
+0
+0
+0
+0
+1
+Indian Olympics Games 01-10-2024 15-10-2024
+0
+0
+0
+-1
+Error
+0
+0
+3
+M.A.Chidambaram Stadium Chepauk:Chennai:Tamil Nadu:600005:India Outdoor Stadium 40000
+Nehru Stadium Periyamet:Chennai:Tamil Nadu:600003:India Outdoor Stadium 50000
+SDAT Multi Purpose Stadium Periyamet:Chennai:Tamil Nadu:600003:India Indoor Stadium 10000
+0
+2
+SDAT Multi Purpose Stadium Periyamet:Chennai:Tamil Nadu:600003:India Indoor Stadium 10000
+Kempegowda Indoor Stadium Arekere:Bengaluru:Karnataka:560076:India Indoor Stadium 5000
+0
+2
+Indian Olympics Games 01-10-2024 15-10-2024
+Indian Premiere League Games 10-10-2024 31-10-2024
+-1
+Error
+0
+-1
+Error
+0
+0
+0
+3
+Track and field Round1A Matches 10-10-2024 15-10-2024
+Track and field Round1B Matches 10-10-2024 15-10-2024
+Track and field Round2 Matches 16-10-2024 20-10-2024
+0
+2
+Track and field Round1A Matches 10-10-2024 15-10-2024
+Track and field Round1B Matches 10-10-2024 15-10-2024
+-1
+Error
+0
+-1
+Error
+0
+-1
+Error
+-1
+Error
+0
+1
+Running Track and field 1
+Nehru Stadium Periyamet:Chennai:Tamil Nadu:600003:India Outdoor Stadium 50000
+2
+Round1A Matches Track and field 1
+M.A.Chidambaram Stadium Chepauk:Chennai:Tamil Nadu:600005:India Outdoor Stadium 40000
+Round1B Matches Track and field 1
+Chinnaswamy Stadium Shivaji Nagar:Bengaluru:Karnataka:560001:India Outdoor Stadium 30000
+0
+2
+Round1A Matches Track and field 1
+M.A.Chidambaram Stadium Chepauk:Chennai:Tamil Nadu:600005:India Outdoor Stadium 40000
+Round1B Matches Track and field 0
+0
+2
+Round1A Matches Track and field 1
+M.A.Chidambaram Stadium Chepauk:Chennai:Tamil Nadu:600005:India Outdoor Stadium 40000
+Round1B Matches Track and field 1
+Eden Gardens B.B.D.Bagh:Kolkata:West Bengal:700021:India Outdoor Stadium 50000
+-1
+Error
+0
+2
+Round1A Matches Track and field 1
+M.A.Chidambaram Stadium Chepauk:Chennai:Tamil Nadu:600005:India Outdoor Stadium 40000
+Round1B Matches Track and field 0
+4
+M.A.Chidambaram Stadium Chepauk:Chennai:Tamil Nadu:600005:India Outdoor Stadium 40000
+Chinnaswamy Stadium Shivaji Nagar:Bengaluru:Karnataka:560001:India Outdoor Stadium 30000
+Nehru Stadium Periyamet:Chennai:Tamil Nadu:600003:India Outdoor Stadium 50000
+Eden Gardens B.B.D.Bagh:Kolkata:West Bengal:700021:India Outdoor Stadium 50000
+0
+3
+M.A.Chidambaram Stadium Chepauk:Chennai:Tamil Nadu:600005:India Outdoor Stadium 40000
+Chinnaswamy Stadium Shivaji Nagar:Bengaluru:Karnataka:560001:India Outdoor Stadium 30000
+Nehru Stadium Periyamet:Chennai:Tamil Nadu:600003:India Outdoor Stadium 50000
+0
+-1
+Error

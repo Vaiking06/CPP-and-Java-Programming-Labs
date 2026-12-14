@@ -1,0 +1,52 @@
+addCongregation "Committee Meetings" "Conference" "10-01-2024" "12-01-2024"
+addCongregation "Indian Olympics" "Games" "01-02-2025" "29-02-2025"
+addCongregation "Indian Olympics" "Games" "01-10-2024" "15-10-2024"
+addCongregation "Indian Premiere League" "Games" "10-10-2024" "31-10-2024"
+showCongregations
+deleteCongregation "Indian Premiere League"
+deleteCongregation "Indian Olympics"
+showCongregations
+addCongregation "Indian Olympics" "Games" "01-10-2024" "15-10-2024"
+showCongregations
+addVenue "M.A.Chidambaram Stadium" "Chepauk:Chennai:Tamil Nadu:600005:India" "Outdoor Stadium" 40000
+addVenue "Chinnaswamy Stadium" "Shivaji Nagar:Bengaluru:Karnataka:560001:India" "Outdoor Stadium" 30000
+addVenue "Nehru Stadium" "Periyamet:Chennai:Tamil Nadu:600003:India" "Outdoor Stadium" 50000
+addVenue "Nehru Stadium" "Pragati Vihar:New Delhi:Delhi:110003:India" "Outdoor Stadium" 60000
+addVenue "SDAT Multi Purpose Stadium" "Periyamet:Chennai:Tamil Nadu:600003:India" "Indoor Stadium" 10000
+addVenue "Eden Gardens" "B.B.D.Bagh:Kolkata:West Bengal:700021:India" "Outdoor Stadium" 50000
+showVenues "Chennai:Tamil Nadu::India"
+addVenue "Kempegowda Indoor Stadium" "Arekere:Bengaluru:Karnataka:560076:India" "Indoor Stadium" 5000
+showVenues ":::India" "Indoor Stadium"
+addCongregation "Indian Premiere League" "Games" "10-10-2024" "31-10-2024"
+showCongregations
+addProgram "Indian Olympics" "Track and field" "Running" "11-10-2024" "16-10-2024"
+addProgram "Indian Olympics" "Track and field" "Running" "09-10-2024" "14-10-2024"
+addProgram "Indian Premiere League" "Track and field" "Round1A Matches" "05-10-2024" "11-10-2024"
+addProgram "Indian Premiere League" "Track and field" "Round1A Matches" "10-10-2024" "15-10-2024"
+addProgram "Indian Premiere League" "Track and field" "Round1B Matches" "10-10-2024" "15-10-2024"
+addProgram "Indian Premiere League" "Track and field" "Round2 Matches" "16-10-2024" "20-10-2024"
+showPrograms "Indian Premiere League"
+deleteProgram "Indian Premiere League" "Round2 Matches"
+showPrograms "Indian Premiere League"
+reserveVenue "M.A.Chidambaram Stadium" "India" "Indian Premiere League" "Cricket Match"
+reserveVenue "M.A.Chidambaram Stadium" "India" "Indian Premiere League" "Round1A Matches"
+reserveVenue "M.A.Chidambaram Stadium" "India" "Indian Premiere League" "Round1B Matches"
+reserveVenue "Chinnaswamy Stadium" "India" "Indian Premiere League" "Round1B Matches"
+reserveVenue "M.A.Chidambaram Stadium" "India" "Indian Olympics" "Running"
+reserveVenue "Chinnaswamy Stadium" "India" "Indian Olympics" "Running"
+reserveVenue "Nehru Stadium" "India" "Indian Olympics" "Running"
+showReserved "Indian Olympics"
+showReserved "Indian Premiere League"
+freeVenue "Chinnaswamy Stadium" "India" "Indian Premiere League" "Round1B Matches"
+showReserved "Indian Premiere League"
+reserveVenue "Eden Gardens" "India" "Indian Premiere League" "Round1B Matches"
+showReserved "Indian Premiere League"
+deleteVenue "Eden Gardens" "India"
+freeVenue "Eden Gardens" "India" "Indian Premiere League" "Round1B Matches"
+showReserved "Indian Premiere League"
+showVenues ":::India" "Outdoor Stadium"
+deleteVenue "Eden Gardens" "India"
+showVenues ":::India" "Outdoor Stadium"
+deleteCongregation "Indian Premiere League"
+showReserved "Indian Premiere League"
+End
