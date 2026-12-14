@@ -1,52 +1,55 @@
+```gitignore
 # ==============================
-# C / C++ Generated Files
+# C / C++ Compiled Files
 # ==============================
-
-# Compiled executables
-a.out
-*.exe
-*.out
-
-# Object and library files
 *.o
 *.obj
-*.so
-*.dll
-*.a
-*.lib
-
-# Debugging files
-*.core
-core
+*.exe
+*.out
+a.out
 
 # ==============================
-# Java Generated Files
+# Java Compiled Files
 # ==============================
-
-# Compiled Java bytecode
 *.class
-
-# Java archives
 *.jar
 *.war
-
-# JVM crash logs
-hs_err_pid*
+*.ear
 
 # ==============================
-# Editor and IDE Files
+# Build Directories
 # ==============================
+build/
+bin/
+out/
+target/
 
-.vscode/
-.idea/
+# ==============================
+# Temporary and Backup Files
+# ==============================
+*.tmp
+*.temp
+*.bak
+*.old
 *.swp
 *.swo
 *~
 
 # ==============================
+# Logs
+# ==============================
+*.log
+
+# ==============================
 # Operating System Files
 # ==============================
-
 .DS_Store
 Thumbs.db
-desktop.ini
+Desktop.ini
+
+# ==============================
+# IDE / Editor Settings
+# ==============================
+.vscode/
+.idea/
+*.code-workspace
