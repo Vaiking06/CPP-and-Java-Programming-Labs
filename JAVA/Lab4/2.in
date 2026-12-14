@@ -1,0 +1,43 @@
+REGISTER_ADMIN A001 "Ananda YR" Ananda.yriiitb.ac.in Preparation=Success100
+REGISTER_ADMIN A001 "Ananda YR" Ananda.yr@iiitb.ac.in Preparation=Success100
+REGISTER_ADMIN A002 "Kurian Polachan" Kurian.polachan@iiitb.ac.in 0_1_X_Don't_Care
+REGISTER_STUDENT S001 "Its Me" its.me@iiitb.ac.in Its#me7
+REGISTER_STUDENT S001 "Its Me" its.me@iiitb.ac.in Its#me69
+REGISTER_STUDENT S002 "Proxy Bhai" proxy.bhai@iiitb.ac.in PrOxY#19999
+REGISTER_STUDENT S003 "Bhaiya Ek Plain Maggie" plain.maggie@iitb.ac.in PLNmg5#607
+LOGIN A001
+LOGIN A001 Preparation=Success100
+CREATE_MCQ_QUIZ A001 Q101 "Endsem Festival" 30
+ADD_MCQ_QUESTION A001 Q101 Q1 "This course is a celebration.. Right?" 5 "yes" "yes"
+ADD_MCQ_QUESTION A001 Q101 Q1 "This course is a celebration.. Right?" 5 "yes;no;maybe;none of the above" "yes"
+ADD_MCQ_QUESTION A001 Q101 Q2 "All questions are pretty straight forward right?" 5 "yes;no;maybe;none of the above" "yes"
+ADD_MCQ_QUESTION A001 Q101 Q2 "Find voltage when I = 1A and R = 5 ohm" 5 "0;1;5;10" "5"
+ADD_MCQ_QUESTION A001 Q101 Q3 "Find voltage when I = 1A and R = 5 ohm" 5 "0;1;5;10" "5"
+LOGOUT A001
+LOGIN A002 0_1_X_Don't_Care
+CREATE_MCQ_QUIZ A001 Q102 "Digital_Design Binary Graded" 10
+CREATE_MCQ_QUIZ A002 Q102 "Digital_Design Binary Graded" 10
+ADD_MCQ_QUESTION A002 Q102 Q1 "How can you easily realize sequence detectors?" 10 "D-Flip-FLop;Shift-Registers;JK-Flip-FLop;T-Flip-Flop" "Shift-Registers"
+LOGIN S001 Its#me69
+CREATE_MCQ_QUIZ S001 Q103 "New Quiz" 20
+START_QUIZ S001 Q101
+START_QUIZ S001 Q101
+START_QUIZ S002 Q102
+LOGIN S002 PrOxY#19999
+START_QUIZ S002 Q102
+START_QUIZ S001 Q102
+ANSWER_QUESTION S001 Q102 Q1 "Shift-Registers"
+ANSWER_QUESTION S001 Q101 Q1 "yes"
+ANSWER_QUESTION S001 Q101 Q2 "no"
+ANSWER_QUESTION S002 Q102 "D-Flip-FLop"
+ANSWER_QUESTION S001 Q101 Q4 "no"
+ANSWER_QUESTION S001 Q101 Q3 "5"
+ANSWER_QUESTION S002 Q102 "Shift-Registers"
+VIEW_SCORE S001 Q101
+VIEW_SCORE S001 Q102
+VIEW_SCORE S002 Q101
+VIEW_SCORE S002 Q102
+LOGOUT S001
+LOGOUT S001
+LOGOUT S002
+EXIT

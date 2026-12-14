@@ -1,0 +1,30 @@
+Electronics Item added: 201 Laptop
+Electronics Item added: 202 Smartphone
+Fashion Item added: 301 Jacket
+Fashion Item added: 302 Shoes
+Regular Customer added: C001 Rahul Verma
+Premium Customer added: C002 Priya Sharma
+Premium Customer added: C003 Ankit Mehta
+Item 201 added to C001's cart
+Item 202 added to C002's cart
+Item 301 added to C003's cart
+Item 302 added to C003's cart
+Items in Cart for C001:
+201 Laptop 55000.0 1 (12 months warranty)
+Items in Cart for C002:
+202 Smartphone 30000.0 1 (24 months warranty)
+Items in Cart for C003:
+301 Jacket 2500.0 1 (Size: M)
+302 Shoes 4000.0 1 (Size: L)
+Total Price for C001: 55000.0
+Total Price for C002 (with discount): 27000.0
+Total Price for C003 (with discount): 5850.0
+Customer Info for C001 (Regular):
+Name: Rahul Verma
+Address: 12_MG_Road_Delhi
+Customer Info for C002 (Premium):
+Name: Priya Sharma
+Address: 45_SP_Marg_Mumbai
+Customer Info for C003 (Premium):
+Name: Ankit Mehta
+Address: 25_JLN_Delhi

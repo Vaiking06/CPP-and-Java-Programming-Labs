@@ -1,0 +1,42 @@
+Error: Invalid email format for Ananda.yriiitb.ac.in
+Admin Registered: A001 Ananda YR
+Admin Registered: A002 Kurian Polachan
+Error: Weak password
+Student Registered: S001 Its Me
+Student Registered: S002 Proxy Bhai
+Student Registered: S003 Bhaiya Ek Plain Maggie
+Error: Invalid command format
+User A001 logged in
+MCQ Quiz Created: Q101 Endsem Festival
+Invalid number of options
+MCQ Question Added: Q1
+MCQ Question Added: Q2
+Error: Question ID Q2 already exists
+MCQ Question Added: Q3
+User A001 logged out
+User A002 logged in
+Error: User A001 is not logged in
+MCQ Quiz Created: Q102 Digital_Design Binary Graded
+MCQ Question Added: Q1
+User S001 logged in
+Error: Access Denied for user S001
+Quiz Started: Q101 Endsem Festival by S001
+User S001 has already started this quiz
+Error: User S002 is not logged in
+User S002 logged in
+Quiz Started: Q102 Digital_Design Binary Graded by S002
+User S001 is attempting another quiz
+This quiz has not been started by user S001
+Answer Submitted for Q1 by S001
+Answer Submitted for Q2 by S001
+Error: Invalid command format
+Error: Invalid Question ID
+Answer Submitted for Q3 by S001
+Error: Invalid command format
+Score for S001 in Q101: 10
+User did not attempt this quiz
+User did not attempt this quiz
+Score for S002 in Q102: 0
+User S001 logged out
+Error: User S001 is alerady logged out
+User S002 logged out

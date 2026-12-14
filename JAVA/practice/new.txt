@@ -1,0 +1,5 @@
+LOGIN "i am ded" 123
+LOGIN "bye" 67
+LOGIN "jilo life" ded
+LOGIN "student" 1976
+EXIT

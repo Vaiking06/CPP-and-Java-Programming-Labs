@@ -1,0 +1,12 @@
+REGISTER_STUDENT S001 Ananya ananya@example.com study2023
+REGISTER_ADMIN A001 Ramesh ramesh@example.com teacher123
+LOGIN A001 teacher123
+CREATE_MCQ_QUIZ Q101 "Indian History" 30
+ADD_MCQ_QUESTION Q101 Q1 "Who was the first President of India?" 5 "Dr. Rajendra Prasad;Mahatma Gandhi;Jawaharlal Nehru" "Dr. Rajendra Prasad"
+LOGOUT A001
+LOGIN S001 study2023
+START_QUIZ S001 Q101
+ANSWER_QUESTION S001 Q101 Q1 "Dr. Rajendra Prasad"
+VIEW_SCORE S001 Q101
+LOGOUT S001
+EXIT

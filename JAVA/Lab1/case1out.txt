@@ -1,0 +1,13 @@
+Item added to inventory: 101 Mobile 15000.0 1
+Item added to inventory: 102 Earphones 500.0 3
+Customer added: C001 "RahulVerma" "rahul.verma@gmail.com" "12MG_Road_Delhi"
+Customer added: C002 "PriyaSharma" "priya.sharma@yahoo.in" "45SP_Marg_Mumbai"
+Item 101 added to C001's cart
+Item 102 added to C001's cart
+Items in Cart for C001:
+101 Mobile 15000.0 1
+102 Earphones 500.0 3
+Total Price for C001: 16500.0
+Customer Info for C002:
+Name: PriyaSharma
+Address: 45SP_Marg_Mumbai
