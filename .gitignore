@@ -1,0 +1,52 @@
+# ==============================
+# C / C++ Generated Files
+# ==============================
+
+# Compiled executables
+a.out
+*.exe
+*.out
+
+# Object and library files
+*.o
+*.obj
+*.so
+*.dll
+*.a
+*.lib
+
+# Debugging files
+*.core
+core
+
+# ==============================
+# Java Generated Files
+# ==============================
+
+# Compiled Java bytecode
+*.class
+
+# Java archives
+*.jar
+*.war
+
+# JVM crash logs
+hs_err_pid*
+
+# ==============================
+# Editor and IDE Files
+# ==============================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==============================
+# Operating System Files
+# ==============================
+
+.DS_Store
+Thumbs.db
+desktop.ini
