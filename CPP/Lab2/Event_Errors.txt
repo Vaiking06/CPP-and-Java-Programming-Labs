@@ -1,0 +1,23 @@
+showVenues
+addVenue "Wankhade Stadium" "Mumbai" 20000
+addVenue "Chinnaswamy Stadium" "Bangalore" 30000
+showVenues
+addEvent "M. A. Chidambaram Stadium" 1 18 23 "Men's T20"
+addVenue "M. A. Chidambaram Stadium" "Chennai" 10000
+showVenues
+addEvent "M. A. Chidambaram Stadium" 1 18 23 "Men's T20"
+addEvent "M. A. Chidambaram Stadium" 3 6 20 "Men's ODI"
+addEvent "M. A. Chidambaram Stadium" 30 8 12 "Women's T20"
+showEvents "M. A. Chidambaram Stadium" 30
+addEvent "M. A. Chidambaram Stadium" 33 18 23 "Men's T20"
+addEvent "M. A. Chidambaram Stadium" 24 18 18 "Men's T20"
+addEvent "M. A. Chidambaram Stadium" 25 20 2 "IPL Match 2"
+showCalendar "M. A. Chidambaram Stadium"
+delEvent "M. A. Chidambaram Stadium" 29 9 "Women's T20"
+delEvent "M. A. Chidambaram Stadium" 30 9 "Women's T20"
+delEvent "M. A. Chidambaram Stadium" 30 8 "Women's T20"
+showEvents "M. A. Chidambaram Stadium" 30
+addEvent "M. A. Chidambaram Stadium" 1 15 19 "Men's T20 Practice"
+addEvent "M. A. Chidambaram Stadium" 1 14 18 "Men's T20 practice"
+showCalendar "M. A. Chidambaram Stadium"
+End

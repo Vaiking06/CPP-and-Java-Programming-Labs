@@ -1,0 +1,15 @@
+showVenues
+addVenue "M. A. Chidambaram Stadium" "Chennai" 10000
+addVenue "M. A. Chidambaram Stadium" "Chennai" 10000
+addVenue "Wankhade Stadium" "Mumbai" 20000
+addVenue "Chinnaswamy Stadium" "Bangalore" 30000
+showVenues
+addVenue "Wankhade Stadium" "Mumbai" 20000
+delVenue "Wankhade Stadium"
+delVenue "Eden Gardens"
+addVenue "Eden Gardens" "Kolkata" 40000
+showVenues
+delVenue "Chinnaswamy Stadium"
+showVenues
+showCalendar "M. A. Chidambaram Stadium"
+End

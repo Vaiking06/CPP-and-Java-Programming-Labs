@@ -1,0 +1,31 @@
+showVenues
+addVenue "Stade de France" "Saint-Dennis" 77000
+showVenues
+addVenue
+"Rolland-Garros" 2
+addVenue
+"Rolland-Garros" "Paris" 34000
+addVenue
+"Parc des Princes" "Paris" 48000
+deleteVenue
+"Place de la Concorde"
+addEvent
+"Rolland-Garros" 5 14 16 "Womens Tennis"
+deleteEvent
+"Rolland-Garros" 5 15 "Womens Tennis"
+addEvent
+"Place de la Concorde" 8 10 12 "Mens Football"
+addVenue
+"Place de la Concorde" "Paris" 20000
+addEvent
+"Parc des Princes" 8 10 12 "Mens Football"
+showEvents
+"Rolland-Garros" 6
+addEvent
+"Place de la Concorde" 8 10 12 "Mens Basketball"
+showEvents
+"Place de la Concorde" 8
+showVenues
+showCalendar
+"Rolland-Garros"
+end
